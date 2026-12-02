@@ -1,16 +1,33 @@
-# React + Vite
+<img src="img/man-wave.svg" align="left" width="170" alt="Man waving hello" />
+<img src="img/boy-namaste.svg" align="right" width="170" alt="Boy greeting with namaste" />
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+<h1 align="center">Hi, I'm Sudip</h1>
 
-Currently, two official plugins are available:
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=900&color=1B5E86&center=true&vCenter=true&width=420&lines=Web+developer;Learning+the+MERN+stack;Building+Research+Hub;Always+learning+something+new" alt="Typing animation" />
+  </a>
+</p>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sudip-codes18&label=profile%20views&color=1b5e86&style=flat" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/sudip-codes18?style=flat&color=1b5e86" alt="Followers" />
+</p>
 
-## React Compiler
+<br clear="all" />
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+18 yrs old web developer from Nepal , itahari .  I love building clean, working things for the web and I'm working my way toward full-stack.
 
-## Expanding the Oxlint configuration
+**Now**
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- Building [Research Hub](https://github.com/sudip-codes18/Research-hub-): a MERN app to search and share research papers
+- Learning React, Node.js, Express and MongoDB
+- Learning something new every day
+
+**Tech I use**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,vite,git,github,vscode&theme=light" alt="Tech stack" />
+
+**Find me**
+
+[GitHub](https://github.com/sudip-codes18) · [Email](mailto:YOUR_EMAIL@example.com) · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN/) · [Instagram](https://www.instagram.com/YOUR_HANDLE) · [X](https://x.com/YOUR_HANDLE)
