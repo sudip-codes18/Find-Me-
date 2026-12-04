@@ -3,7 +3,7 @@
 
 A simple web app to search any GitHub user and view their profile details.
 
-🌐 **Live Demo:** soon be hosted in vercel/ netlify.
+🌐 **Live Demo:** https://find-me-rho.vercel.app/
 
 ## ✨ Features
 - Search any GitHub username
