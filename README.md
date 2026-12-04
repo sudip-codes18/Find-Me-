@@ -1,33 +1,27 @@
-<img src="img/man-wave.svg" align="left" width="170" alt="Man waving hello" />
-<img src="img/boy-namaste.svg" align="right" width="170" alt="Boy greeting with namaste" />
+# 🔍 User Finder
 
-<h1 align="center">Hi, I'm Sudip</h1>
+A simple web app to search any GitHub user and view their profile details.
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=900&color=1B5E86&center=true&vCenter=true&width=420&lines=Web+developer;Learning+the+MERN+stack;Building+Research+Hub;Always+learning+something+new" alt="Typing animation" />
-  </a>
-</p>
+🌐 **Live Demo:** soon be hosted in vercel/ netlify.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sudip-codes18&label=profile%20views&color=1b5e86&style=flat" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/sudip-codes18?style=flat&color=1b5e86" alt="Followers" />
-</p>
+## ✨ Features
+- Search any GitHub username
+- View profile, repos, followers & more
+- Responsive design
 
-<br clear="all" />
+## 🛠️ Built With
+- React js 
 
-18 yrs old web developer from Nepal , itahari .  I love building clean, working things for the web and I'm working my way toward full-stack.
+## 🚀 Getting Started
+1. Clone the repo
+   git clone https://github.com/your-username/your-repo.git
 
-**Now**
 
-- Building [Research Hub](https://github.com/sudip-codes18/Research-hub-): a MERN app to search and share research papers
-- Learning React, Node.js, Express and MongoDB
-- Learning something new every day
+## 📸 Screenshots
+![App Screenshot](screenshot.png)
 
-**Tech I use**
+## 🤝 Contributing
+Pull requests are welcome!
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,vite,git,github,vscode&theme=light" alt="Tech stack" />
-
-**Find me**
-
-[GitHub](https://github.com/sudip-codes18) · [Email](mailto:YOUR_EMAIL@example.com) · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN/) · [Instagram](https://www.instagram.com/YOUR_HANDLE) · [X](https://x.com/YOUR_HANDLE)
+## 📄 License
+MIT
