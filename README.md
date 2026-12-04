@@ -15,7 +15,7 @@ A simple web app to search any GitHub user and view their profile details.
 
 ## 🚀 Getting Started
 1. Clone the repo
-   git clone https://github.com/your-username/your-repo.git
+   git clone https://github.com/sudip-codes18/Find-Me-
 
 
 ## 📸 Screenshots
